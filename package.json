@@ -8,8 +8,8 @@
   "license": "MIT",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ts-node -O '{\"module\": \"commonjs\"}' build.ts",
+    "start": "node init && ng serve",
+    "build": "node init && ts-node -O '{\"module\": \"commonjs\"}' build.ts",
     "test": "ng test --watch=false",
     "test:watch": "ng test",
     "test:ci": "ng test --watch=false --code-coverage --no-progress",
